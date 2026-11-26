@@ -1,0 +1,15 @@
+name: TaskFlow CI/CD
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  test-pipeline:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Welcome
+        run: echo "GitHub Actions is running for TaskFlow!"
