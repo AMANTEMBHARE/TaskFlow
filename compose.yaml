@@ -1,6 +1,6 @@
 services:
   backend:
-    image: taskflow-backend:1.0
+    image: ghcr.io/amantembhare/taskflow-backend:latest
     container_name: taskflow-backend
     env_file:
       - ./backend/.env
@@ -12,7 +12,7 @@ services:
     restart: unless-stopped
 
   frontend:
-    image: taskflow-frontend:1.0
+    image: ghcr.io/amantembhare/taskflow-frontend:latest
     container_name: taskflow-frontend
     ports:
       - "8080:80"
