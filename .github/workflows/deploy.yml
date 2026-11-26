@@ -7,13 +7,16 @@ on:
   workflow_dispatch:
 
 permissions:
-   contents: read
-   packages: write
+  contents: read
+  packages: write
 
 jobs:
   test-pipeline:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Welcome
         run: echo "GitHub Actions is running for TaskFlow!"
